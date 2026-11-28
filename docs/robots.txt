@@ -1,3 +1,20 @@
+# Semrush
+user-agent: SemrushBot
+crawl-delay: 20
+disallow:
+
+user-agent: SiteAuditBot
+disallow: /
+
+# Ahrefs
+user-agent: AhrefsBot
+crawl-delay: 20
+disallow:
+
+user-agent: AhrefsSiteAudit
+disallow: /
+
+
 #  Meta
 user-agent: Meta-WebIndexer
 crawl-delay: 8
@@ -10,17 +27,6 @@ disallow:
 user-agent: Meta-ExternalAgent
 crawl-delay: 10
 disallow:
-
-# Semrush
-user-agent: SemrushBot
-disallow: /
-
-user-agent: SiteAuditBot
-disallow: /
-
-# Ahrefs
-user-agent: AhrefsBot
-disallow: /
 
 user-agent: MJ12bot
 crawl-delay: 4
