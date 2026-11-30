@@ -4,7 +4,8 @@ crawl-delay: 20
 disallow:
 
 user-agent: SiteAuditBot
-disallow: /
+crawl-delay: 10
+disallow:
 
 # Ahrefs
 user-agent: AhrefsBot
