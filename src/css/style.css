@@ -303,6 +303,18 @@ footer section#notes sup, main aside.inline-notes sup {font-size: 0.88rem;
 /* Put some space between the superscript and the note */
 footer section#notes sup, main aside.inline-notes sup {margin-right: .8em;}
 
+/* Outline footnote when the link to it is clicked */
+main sup.fn a:target {font-weight: bold;
+border: 1px solid var(--bold-color);
+margin-left: .065em;
+margin-right: .065em;
+padding: .15em .33em .38em .33em;} 
+
+section#notes aside:target {border-left: 1px solid var(--bold-color);
+margin-left: -1%;
+padding-left: .9%;} 
+
+
 /* This is only for table notes.
  * The notes are indented the same amount as the table, and a left-border of the same color as the table's */
 main aside.inline-notes {margin-left: clamp(1rem, 2.1vw, 1.75rem);
