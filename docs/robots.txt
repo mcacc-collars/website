@@ -26,7 +26,10 @@ disallow:
 
 user-agent: Meta-ExternalAgent
 crawl-delay: 10
-disallow:
+disallow: /donors/
+disallow: /shelter/
+disallow: /resources/collars_leashes/
+disallow: /resources/leash_sleeve/
 
 user-agent: MJ12bot
 crawl-delay: 4
