@@ -3,7 +3,7 @@ user-agent: SemrushBot
 crawl-delay: 20
 disallow:
 
-user-agent: SiteAuditBot
+User-agent: SiteAuditBot
 crawl-delay: 10
 allow: /
 
