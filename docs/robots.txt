@@ -3,9 +3,9 @@ user-agent: SemrushBot
 crawl-delay: 20
 disallow:
 
-User-agent: SiteAuditBot
-crawl-delay: 10
-allow: /
+#user-agent: SiteAuditBot
+#crawl-delay: 2
+#disallow:
 
 # Ahrefs
 user-agent: AhrefsBot
@@ -13,18 +13,15 @@ crawl-delay: 20
 disallow:
 
 user-agent: AhrefsSiteAudit
-disallow: /
-
-
-#  Meta
-user-agent: Meta-WebIndexer
-crawl-delay: 8
 disallow:
 
+
+# Meta
 user-agent: Meta-ExternalAds
 crawl-delay: 30
 disallow:
 
+user-agent: Meta-WebIndexer
 user-agent: Meta-ExternalAgent
 crawl-delay: 10
 disallow: /donors/
