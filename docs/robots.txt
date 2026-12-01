@@ -13,6 +13,7 @@ crawl-delay: 20
 disallow:
 
 user-agent: AhrefsSiteAudit
+crawl-delay: 4
 disallow:
 
 
