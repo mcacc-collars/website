@@ -30,6 +30,8 @@ disallow: /shelter/
 disallow: /resources/collars_leashes/
 disallow: /resources/leash_sleeve/
 
+# FacebookExternalHit (no rules yet)
+
 user-agent: MJ12bot
 crawl-delay: 4
 disallow:
