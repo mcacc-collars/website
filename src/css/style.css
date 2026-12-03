@@ -217,8 +217,11 @@ ol p, ul p {margin-top: .55em; margin-bottom: .55em;}
 /* misc style */
 .center {text-align: center;}
 .smaller {font-size: 90%;}
-.archived {font-size: smaller;}
-.archived a {font-style: italic;}
+.archived {vertical-align: super;
+font-size: .78em;
+font-style: italic; 
+white-space: nowrap;} /* or use word-joiner \u2060 or &#8288; */
+.archived a {font-style: italic; letter-spacing: 0.025em;}
 span.nowrap {white-space: nowrap;}
 
 
@@ -449,7 +452,7 @@ header > nav > ul li {
  * whitespace (linefeed) before each <li>. The separator wasn't equally spaced
  * between each link.). I don't think I want non-breaking spaces either. It would
  * be better if the breadcrumbs wrapped. The flex was set to wrap, which forced
- * the display drop-down to a new line. I changed that to no-wrap. Now the bread-
+ * the display drop-down to a new line. I changed that to nowrap. Now the bread-
  * crumbs wrap to a new line. */
 header > nav > ul li+li:before {
 	padding: 2px;
