@@ -217,12 +217,23 @@ ol p, ul p {margin-top: .55em; margin-bottom: .55em;}
 /* misc style */
 .center {text-align: center;}
 .smaller {font-size: 90%;}
-.archived {vertical-align: super;
-font-size: .78em;
-font-style: italic; 
-white-space: nowrap;} /* or use word-joiner \u2060 or &#8288; */
-.archived a {font-style: italic; letter-spacing: 0.025em;}
 span.nowrap {white-space: nowrap;}
+
+/* The "archived" reference link can also occur within footnotes */
+sup.arch {
+font-size: .76em;
+font-style: italic;
+line-height: .8em; 
+white-space: nowrap; } /* or use word-joiner \u2060 or &#8288; */
+
+sup.arch a {
+text-decoration-line: none;
+text-decoration-thickness: .01em;
+/* text-underline-offset: .22em; */
+}
+
+/* increase the letter spacing just a little for readability
+sup.archived a {letter-spacing: 0.025em;} */
 
 
 /***********************************************
@@ -297,22 +308,21 @@ div.images a {padding: 0;
 /* FOOTNOTES "sup" appearance
  * - section#notes is in the footer. 
  * - aside.inline-notes is in main (only the collars_leashes & lk1900 pages) */
-footer section#notes sup, main aside.inline-notes sup {font-size: 0.88rem;
+footer section#notes > aside > p:first-of-type sup:first-of-type, main aside.inline-notes sup {font-size: 0.88rem;
 	vertical-align: text-top;
 	position: relative;
 	top: -0.18rem;
-	right: -0.01rem;}
+	right: -0.01rem;
+	margin-right: .8em; /* Put some space between the superscript and the note */ }
 
-/* Put some space between the superscript and the note */
-footer section#notes sup, main aside.inline-notes sup {margin-right: .8em;}
-
-/* Outline footnote when the link to it is clicked */
+/* Outline footnote reference when the link to it is clicked (from the footnote) */
 main sup.fn a:target {font-weight: bold;
 border: 1px solid var(--bold-color);
 margin-left: .065em;
 margin-right: .065em;
 padding: .15em .33em .38em .33em;} 
 
+/* Sidebar footnote when link to it is clicked (from the reference) */
 section#notes aside:target {border-left: 1px solid var(--bold-color);
 margin-left: -1%;
 padding-left: .9%;} 
