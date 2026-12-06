@@ -22,7 +22,10 @@ user-agent: Meta-ExternalAds
 crawl-delay: 30
 disallow:
 
+# Badly behaved
 user-agent: Meta-WebIndexer
+disallow: /
+
 user-agent: Meta-ExternalAgent
 crawl-delay: 10
 disallow: /donors/
