@@ -22,7 +22,7 @@ user-agent: Meta-ExternalAds
 crawl-delay: 30
 disallow:
 
-# Badly behaved
+# BLOCK. Doesn't respect crawl-delay
 user-agent: Meta-WebIndexer
 disallow: /
 
@@ -36,6 +36,11 @@ disallow: /resources/leash_sleeve/
 # FacebookExternalHit (no rules yet)
 
 user-agent: MJ12bot
+crawl-delay: 4
+disallow:
+
+# Archive.org doesn't seem to respect crawl-delay
+user-agent: archive.org_bot
 crawl-delay: 4
 disallow:
 
