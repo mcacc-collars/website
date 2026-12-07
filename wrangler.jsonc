@@ -5,7 +5,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "website",
-  "compatibility_date": "2026-11-06",
+  "compatibility_date": "2026-12-06",
   "preview_urls": false,
   "assets": {
     "directory": "./docs",
@@ -23,15 +23,18 @@
 * non-production branches."). It had to be set "false" here or a dev URL would
 * be created.
 *
-* 4. My worker settings are
-*      Build command: (none)
-*      Deploy command: npx wrangler deploy
-*      Root directory: /
+* 4. My worker settings (Cloudflare dashboard) are:
+*	   Build command: (none)
+*	   Deploy command: npx wrangler deploy
+*	   Root directory: /
 *
-*      Build watch paths - Include paths:
-*        docs/*
-*        wrangler.jsonc (if you want changes to the config to cause build)
+*	   Build watch paths:
+*		 - Include paths:
+*		   docs/*
+*		   wrangler.jsonc (if you want changes to the config to cause build)
 *
+*		 - Exclude paths:
+*		   docs/.htaccess (not used; i.e., in docs/.assetsignore)  
 *
 * ADDITIONAL INFO:
 *
