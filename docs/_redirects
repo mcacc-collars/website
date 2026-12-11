@@ -3,18 +3,12 @@
 # eventually. (Other redirects that will last forever are in cloudflare's
 # Rules > Overview > Redirect rules (and Bulk Redirects linked from there).
 
-/images/collar-size-chart.gif /images/collar-size-chart.svg 301
-
-/images/leash_sleeve-dimensions-quick-ref.gif /images/leash_sleeve-dimensions-quick-ref.svg 301
-
-/images/leash_sleeve-paper-template-for-making-plastic-template.gif /images/leash_sleeve-paper-template-for-making-plastic-template.svg 301
 
 
 #-------------------------------------------------------------------------------
 # The following return 410-gone now (see workers/return-410.js in the repo).
 # That route (worker) applies before these redirects. (These redirects don't
 # have to be commented out. They'll never fire when the route is created.)
-#
 
 #/donors / 301
 #/donors/ / 301
@@ -23,5 +17,9 @@
 #/shelter/ / 301
 
 #/resources/leash_sleeve* /resources/leash-sleeve:splat 301
-
 #/resources/collars_leashes* /resources/collars-leashes:splat 301
+
+# ------
+#/images/collar-size-chart.gif /images/collar-size-chart.svg 301
+#/images/leash_sleeve-dimensions-quick-ref.gif /images/leash_sleeve-dimensions-quick-ref.svg 301
+#/images/leash_sleeve-paper-template-for-making-plastic-template.gif /images/leash_sleeve-paper-template-for-making-plastic-template.svg 301
