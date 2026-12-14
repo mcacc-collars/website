@@ -724,3 +724,15 @@ body#sleeve img#dim-quick-ref {aspect-ratio: 680 / 448;}
 body#sleeve-template img#paper-template {aspect-ratio: 520 / 289;}
 
 /* } */ /* END SLEEVE-TEMPLATE */
+
+
+/* SYS-404 */
+/* @scope (body#sys-404) { */
+
+body#sys-404 h1 {text-align: center;}
+body#sys-404 main div {text-align: center;}
+body#sys-404 img {border: none;
+width: 45%; height: auto;
+filter: invert(70%) opacity(68%);}
+
+/* } */ /* END SYS-404 */
