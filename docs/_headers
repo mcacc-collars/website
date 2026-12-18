@@ -1,26 +1,27 @@
 # This file is used only with Cloudflare Workers. 
 #
-# 3hr	6hr		12hr	1day 	2day	3day	4day	
-# 10800	21600	43200	86400	172800	259200	345600
+# 3hr	6hr		12hr	1day 	2day	3day	4day	5day
+# 10800	21600	43200	86400	172800	259200	345600	432000
 #
 # 1wk		2wk		4wk		8wk
 # 604800	1209600	2419200	4838400
 #
-# 1mo		2mo		1yr 
-# 2628000	5256000	31536000
+# 1mo		2mo		3mo		4mo			6mo			1yr 
+# 2628000	5256000 7776000 10519000	15768000	31536000
 
 #------------------------
 # Sitewide (security headers)
 /*
 	Referrer-Policy: strict-origin-when-cross-origin
 	X-Content-Type-Options: nosniff
-	Strict-Transport-Security: max-age=5256000; includeSubDomains
+	Strict-Transport-Security: max-age=7776000; includeSubDomains
 
-# fallback: script-src 'unsafe-inline'
+# 
+# I don't have to fallback anymore: script-src 'unsafe-inline'
 #		Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline';  img-src 'self';  object-src 'none'; frame-ancestors 'none'; base-uri 'self'
 
 #------------------------
-# /.well-known gets no hsts. (It gets no http nor apex redirect either. 
+# /.well-known gets no hsts. (It gets no http nor apex bulk-redirect either. 
 # This directory "is what it is." I block .php & query strings with security rules.)
 /.well-known*
 	! Strict-Transport-Security
@@ -35,86 +36,131 @@
 # ! Cache-Control to remove/replace value
 
 # Home (non-html files) for 1 week
+
+# ads.txt never changes:
+#	1 mo + 1 wk additional
 /ads.txt
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=2628000, stale-while-revalidate=604800
 	Content-Type: text/plain; charset=utf-8
+# This app-ads.txt is just a symbolic link to ads.txt
+/app-ads.txt
+	Cache-Control: public, max-age=2628000, stale-while-revalidate=604800
+	Content-Type: text/plain; charset=utf-8
+
+
+# Favicons almost never change
+#	2 wks, 4 days additional
 /android-chrome-192x192.png
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
 	Content-Type: image/png
 /android-chrome-512x512.png
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
 	Content-Type: image/png
-/app-ads.txt
-	Cache-Control: public, max-age=604800
-	Content-Type: text/plain; charset=utf-8
 /apple-touch-icon.png
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
 	Content-Type: image/png
 /favicon.ico
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
 	Content-Type: image/x-icon
 /favicon-16x16.png
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
 	Content-Type: image/png
 /favicon-32x32.png
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
 	Content-Type: image/png
 /icon.svg
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
 	Content-Type: image/svg+xml; charset=utf-8
-	Content-Security-Policy: default-src 'none'; script-src 'none'; style-src 'unsafe-inline'
+	Content-Security-Policy: default-src 'none'; script-src 'none'; style-src 'none'
+	
+	# the prior .svg was just a .png wrapped in svg tags. It required style-src unsafe-inline.
+	# Content-Security-Policy: default-src 'none'; script-src 'none'; style-src 'unsafe-inline'
+
+
+# LICENSE.txt never changes
+#	1 mo + 1 wk additional
 /LICENSE.txt
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=2628000, stale-while-revalidate=604800
 	Content-Type: text/plain; charset=utf-8
+
+# llms.txt shouldn't change.
+#	2 wks + 1 wk additional
 /llms.txt
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=1209600, stale-while-revalidate=604800
 	Content-Type: text/plain; charset=utf-8
+
+# robots.txt is cached for 6 hrs
+/robots.txt
+	Cache-Control: public, max-age=21600
+	Content-Type: text/plain; charset=utf-8
+
+# Sitemap is cached 1day
+/sitemap.xml
+	Cache-Control: public, max-age=86400
+	Content-Type: application/xml; charset=utf-8
+/sitemap.xml.gz
+	Cache-Control: public, max-age=86400
+	Content-Type: application/gzip
+
+# site.webmanifest is much like faviicons
+#	2 wks, 4 days additional
 /site.webmanifest
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
 	Content-Type: application/json
 
+
 #------------------------
-# Home (html) 4 days
+# All the html is cached fairly short. The home page doesn't change as often
+# as the other pages. 
+
+# Home (html) 2 day + 2 day (I was doing 4 days + 0)
+# - I could go longer after the site's done.
 #
 /
-	Cache-Control: public, max-age=345600
-
+	Cache-Control: public, max-age=172800, stale-while-revalidate=172800
 	Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=()
 	X-Frame-Options: DENY
 
-	# Note: if darkmode stops working, check the script-src hash
-	
+	# Note!!! if darkmode stops working, check the script-src hash !!!! >>>>
+
 	Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-rEaXJQujwFig9Fiflr+rVPy+GReId/T8HZe8r6+AzqE='; style-src 'self';  img-src 'self';  object-src 'none'; frame-ancestors 'none'; base-uri 'self'
+	#                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 #
-# Resources (html) for 2 days
+# Resources (html) for 12 hrs + 12 hrs (I was doing 2 days + 0)
+# - I should do 1 day + 1 day, then 2 + 1 as the html isn't changed as much over time.
 /resources/*
-	Cache-Control: public, max-age=172800
+	Cache-Control: public, max-age=43200, stale-while-revalidate=43200
 	Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=()
 	X-Frame-Options: DENY
 	Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-rEaXJQujwFig9Fiflr+rVPy+GReId/T8HZe8r6+AzqE='; style-src 'self';  img-src 'self';  object-src 'none'; frame-ancestors 'none'; base-uri 'self'
 
+# The images & files dir listings don't change often. Almost nobody looks at
+# them anyway. 3 days + 0
+#
 # Images (html)
 /images/
+	Cache-Control: public, max-age=259200
 	Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=()
 	X-Frame-Options: DENY
 	Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-rEaXJQujwFig9Fiflr+rVPy+GReId/T8HZe8r6+AzqE='; style-src 'self';  img-src 'self';  object-src 'none'; frame-ancestors 'none'; base-uri 'self'
 
 # Files (html)
 /files/
+	Cache-Control: public, max-age=259200
 	Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=()
 	X-Frame-Options: DENY
 	Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-rEaXJQujwFig9Fiflr+rVPy+GReId/T8HZe8r6+AzqE='; style-src 'self';  img-src 'self';  object-src 'none'; frame-ancestors 'none'; base-uri 'self'
 
 
 #------------------------
-# Cache /image files 1 week
+# Cache /image files 5 days + 2 days (was doing 1 week + 0)
 /images/*
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=432000, stale-while-revalidate=172800
 	Cross-Origin-Resource-Policy: same-site
 
 /images-ref/*
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=432000, stale-while-revalidate=172800
 	Cross-Origin-Resource-Policy: same-site
 
 /images*.jpg
@@ -126,6 +172,7 @@
 /images*.svg
 	Content-Type: image/svg+xml; charset=utf-8
 	Content-Disposition: inline
+	# I need to figure out why I have to use unsafe-inline for style
 	Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; frame-ancestors 'none'; sandbox;
 
 #------------------------
@@ -135,22 +182,25 @@
 
 
 #------------------------
-# Cache css 1 week (I should do a month. I can bust the cache.)
+# Cache css & js for 1 YEAR (immutable).
+# Use version number in filename to bust the cache.
 /css/*.css
-	Cache-Control: public, max-age=604800
+	Cache-Control: public, max-age=31536000, immutable
 	Cross-Origin-Resource-Policy: same-site
 	Content-Type: text/css; charset=utf-8
 
 	# Don't cache css long if changing style rapidly
-	# Cache-Control: public, max-age=300
+	# 	Cache-Control: public, max-age=300
+	# I was using 1 week
+	#	Cache-Control: public, max-age=604800
 
-
-#------------------------
-# Cache js 4 weeks (darkmode.js almost never changes. I can bust the cache with the url.)
 /js/*.js
-	Cache-Control: public, max-age=2419200
+	Cache-Control: public, max-age=31536000, immutable
 	Cross-Origin-Resource-Policy: same-site
 	Content-Type: text/javascript; charset=utf-8
+
+	# I was using 4 weeks:
+	#	Cache-Control: public, max-age=2419200
 
 
 #------------------------
