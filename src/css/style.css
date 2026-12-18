@@ -194,7 +194,13 @@ a {display: inline-block;
 
 text-decoration-line: underline;
 text-decoration-thickness: .05em;
-text-underline-offset: .2em;}
+
+/* I like a little space between text & underline */
+text-underline-offset: .21em;}
+
+/* The space I like for links in ordinary text is too much for headers. So far,
+ * I only have links within h2 headers. */
+h2 a, h3 a, h4 a, h5 a, h6 a {text-underline-offset: .19em;}
 
 /* Turn off link styling for inline notes */
 sup.fn.inline a {
@@ -219,18 +225,30 @@ ol p, ul p {margin-top: .55em; margin-bottom: .55em;}
 .smaller {font-size: 90%;}
 span.nowrap {white-space: nowrap;}
 
-/* The "archived" reference link can also occur within footnotes */
+
+/* Remember: the "archived" reference link can also occur within footnotes */
 sup.arch {
 font-size: .76em;
 font-style: italic;
 line-height: .8em; 
-white-space: nowrap; } /* or use word-joiner \u2060 or &#8288; */
+white-space: nowrap; } /* or use word-joiner? \u2060 or &#8288; */
 
 sup.arch a {
 text-decoration-line: none;
-text-decoration-thickness: .01em;
-/* text-underline-offset: .22em; */
-}
+/* text-decoration-style: dotted; 
+text-underline-offset: .22em;
+text-decoration-thickness: .01em; */ }
+
+/* Insert NE arrow to external links - but not archive links */
+a:not(sup *)[rel~="external"]::after {
+content: " ↗";
+display: inline-block;
+margin-left: 0.18em;
+font-size: 0.83em;
+text-decoration: none;
+vertical-align: super;
+line-height: .8em;}
+
 
 /* increase the letter spacing just a little for readability
 sup.archived a {letter-spacing: 0.025em;} */
