@@ -1,25 +1,152 @@
+#*******************************************************************************
+# 1. docs/_headers
+#
+# This file can be used to redirect requests. I use it for short-lived
+# redirects. After some time, I enable workers/return-410.js and serve a 410-
+# Gone. (Apparently, some crawlers won't stop crawling a redirected URL until 
+# they're told it's gone.).
+#
+# Below are some examples of redirects I've used in this file:
+#
+#	/shelter/ / 301 (I had to write a rule without the trailing slash to catch
+#                    that url too.).
+#	/resources/leash_sleeve* /resources/leash-sleeve:splat 301
+#	/images/collar-size-chart.gif /images/collar-size-chart.svg 301
+#
+# I'm not redirecting anything (here) now. But, Cloudflare has two other
+# redirect features (in the Dashboard). I document how I use those below:
 #-------------------------------------------------------------------------------
-# These redirects are expected to stop occurring, replaced with 410-gone
-# eventually. (Other redirects that will last forever are in cloudflare's
-# Rules > Overview > Redirect rules (and Bulk Redirects linked from there).
 
 
-
+#*******************************************************************************
+# 2. Dashboard > Rules > Overview > Redirect rules
+#
+# I used to redirect http & apex (to www) using that feature. This executes
+# before Security > Security Rules (where I block malicious requests).
+# Redirecting malicious requests only to block them seemed wrong. Plus, the
+# Security > Analytics display because it logs the redirected traffic (and 
+# its return visit to be blocked too. You can filter the blocked traffic
+# out. But, you still have to see the pre-block visit that was redirected.).
+#
+# I chose to do this redirect in bulk redirects, explained below. But, this
+# is how I used to do it here:
+#
+# "Create rule" as a "custom filter expression:"
+#
+#   - "When incoming requests match..."
+#     - Chose "Edit expression:"
+#       not starts_with(http.request.uri.path, "/.well-known/") and
+#          (
+#          not ssl or 
+#          http.host eq "mcacc-collars.charity"
+#          )
+#	  
+#   - "Then..."
+#     - "URL redirect"
+#       Type: Dynamic
+#       Expression: concat("https://www.mcacc-collars.charity", http.request.uri.path)
+#       Status: 301
+#       Preserve query string: not checked. (Query strings aren't used. I even
+#         block requests with query strings. See docs/.htaccess for more info)
 #-------------------------------------------------------------------------------
-# The following return 410-gone now (see workers/return-410.js in the repo).
-# That route (worker) applies before these redirects. (These redirects don't
-# have to be commented out. They'll never fire when the route is created.)
 
-#/donors / 301
-#/donors/ / 301
+#*******************************************************************************
+# 3. Dashboard > Account home > Delivery & performance > Bulk redirects
+#
+# I have two sets of redirects:
+#
+#-----------------------------
+# 3a. http & apex (to www):
+#
+#   Create a "bulk redirect list" with these values:
+#
+#     SOURCE URL                        TARGET URL                         STATUS
+#     http://mcacc-collars.charity/     https://www.mcacc-collars.charity/ 301
+#     https://mcacc-collars.charity/    "                                  301
+#     http://www.mcacc-collars.charity/ "                                  301
+#
+#     You MUST enable "parameters" for EACH rule:
+#       - Subpath matching (matches any source URL after /) 
+#       - Preserve path suffix (adds anything after / to the target URL)
+#       - Query String & subdomnains aren't used.
+#  
+#   Those three rules cover every possible condition with just one redirect.
+#
+#   Next, create a "Bulk Redirect Rule," and choose the option "use expression
+#   editor." Enter this expression in the editor (not the "builder"):
+#
+#     http.request.full_uri in $apex_to_www and
+#     (not starts_with(http.request.uri.path, "/.well-known/"))
+#
+#   That rule will apply the redirects to everything except /.well-known/
+#   (RFC 8615 has some requirements for never redirecting to www if it's not
+#   specified. And, not to https in some cases. I chose not to do anything
+#   with it. (But, I block .php requests. That's documented in /docs/.htaccess).
+#
+#   I don't understand the other options there ("apply matching url" "Name" &
+#   "key".) Mine are set: name = "apex_to_www", and key = "http.request.full_uri".
+#   (I've never been able to use a different key value.).
+#
+#   It's important to note: Cloudflare has an option to require https (SSL >
+#   Edge Certificates > Always use...). I don't use that because
+#   http://mcacc-collars.charity would be redirected twice. First, by that
+#   option (to https), and then to www by the above rules.
+#    
+#   Note: I do use the http header "Strict-Transport-Security:" to require
+#   https. See docs/_headers.
+#
+#-----------------------------
+# 3b. Redirect other things
+#
+#   3.b.1. /images/[subdirectory] to /images/ 
+#
+#   I created another bulk-redirect list for /images/medium/ & /small/ sub-
+#   directories. They have smaller versions of the images in /images. I provide
+#   directory browsing (I serve an index.html) for /images, but not for those
+#   sub-directories. Here, I redirect any request to browse those subdirs to
+#   /images/:
+#
+#
+# SOURCE URL                     								TARGET URL									STATUS
+# https://www.mcacc-collars.charity/images/medium				https://www.mcacc-collars.charity/images/ 	301
+# https://www.mcacc-collars.charity/images/medium/				"											301
+# https://www.mcacc-collars.charity/images/medium/index.html	"											301
+# https://www.mcacc-collars.charity/images/small				"											301
+# https://www.mcacc-collars.charity/images/small/				"											301
+# https://www.mcacc-collars.charity/images/small/index.html		"											301
+#
+#   Do not enable any "parameters."
+#
+# 3.b.2. Redirect three other things:
+#
+#   "/license.txt" 			to "/LICENSE.txt"
+#   "/manifest.webmanifest" to "/site.webmanifest"
+#   "/security.txt" 		to "/.well-known/security.txt"
+#
+# Those are valid requests, but served by the other names. 
+#
+#*******************************************************************************
 
-#/shelter / 301
-#/shelter/ / 301
-
-#/resources/leash_sleeve* /resources/leash-sleeve:splat 301
-#/resources/collars_leashes* /resources/collars-leashes:splat 301
-
-# ------
-#/images/collar-size-chart.gif /images/collar-size-chart.svg 301
-#/images/leash_sleeve-dimensions-quick-ref.gif /images/leash_sleeve-dimensions-quick-ref.svg 301
-#/images/leash_sleeve-paper-template-for-making-plastic-template.gif /images/leash_sleeve-paper-template-for-making-plastic-template.svg 301
+# SUMMARY:
+#
+# 1. I use this file for short-lived redirects. I expect crawlers to stop
+# accessing the redirected path. Eventually I'll stop redirecting it, and serve
+# 410-Gone (see workers/return-410.js).
+#
+# 2. I use bulk redirects for redirects that won't go away.
+#
+# 3. I should probably use Rules > Overview > Redirects for http & apex.
+#
+# That would be better for legit traffic (which wouldn't be whitelisted twice in
+# Security > Security rules). I didn't like how redirecting before blocking
+# created so much noise in Security > Analytics. But, Cloudflare has added
+# "Observability" tools. If I could get accustomed to that, maybe I wouldn't 
+# care about Security > Analytics.
+#
+# But, I get so many malicious requests that it seems better to block them
+# first. That necessitates legit requests falling through the whitelist 
+# rule twice. But, that only on their first visit when they may have typed
+# "http" - or left out "www." I keep thinking it's better to stop the
+# malicious requests since they're 100x more frequent (instead of redirecting
+# them back before doing it).
+#

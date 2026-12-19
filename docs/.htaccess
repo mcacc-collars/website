@@ -1,145 +1,10 @@
 #*******************************************************************************
 # This site is hosted on Cloudflare Workers. It doesn't use .htaccess. In this
-# file, I describe
-#   	2. Cloudflare configuration & rules (I use now)
+# file, I describe the  Security > Security rules I use. (See docs/_redirects
+# for the redirect rules I use.)
 #*******************************************************************************
 
-# * REDIRECT HTTP & NON-WWW TO WWW:
-#
-# It's important to note;
-#	1. Cloudflare has an option to require https (SSL > Edge Certificates >
-#     Always use...). I don't use that because http://mcacc-collars.charity
-#     would be redirected twice. First, by that option (to https), and then to
-#     www by the following rules.
-#    
-#     Note: I do use the http header "Strict-Transport-Security:" to require
-#     https. See docs/_headers
-#   2. I don't redirect if the path starts with /.well-known/
-#     RFC 8615 has some requirements for never redirecting to www if it's not
-#     specified. And, not to https in some cases. I choose not to do anything
-#     with it. (But, .php requests are blocked below.).
-#
-#    http & non-www redirects can be done (as one redirect) in two places:
-#
-#   1. "Bulk redirects:"
-#     - Go to home (domains) > "Delivery & performance > Bulk redirects."
-# 	  - Create a "bulk redirect list" with these three items:
-#	 
-#     SOURCE URL                        TARGET URL                         STATUS
-#     http://mcacc-collars.charity/     https://www.mcacc-collars.charity/ 301
-#     https://mcacc-collars.charity/    "                                  301
-#     http://www.mcacc-collars.charity/ "                                  301
-#
-#     You MUST enable these "parameters" for EACH rule:
-#       - Subpath matching (matches any source URL after /) 
-#       - Preserve path suffix (adds anything after / to the target URL)
-#      
-#       - I also enable "preserve query string" because my links to .css & .js
-#       use query strings for cache busting. (Any other requests with a query
-#       string are blocked in Security > Security Rules.).
-#
-#   Those rules cover every possible condition with just one redirect.
-#
-#   Next, create a "Bulk Redirect Rule," and choose the option "use expression
-#   editor." Enter this expression in the editor (not the "builder"):
-#
-#     http.request.full_uri in $apex_to_www and
-#     (not starts_with(http.request.uri.path, "/.well-known/"))
-#
-#    That rule will limit the redirects to everything except /.well-known/
-#
-#    I don't understand the other options there ("apply matching url" Name &
-#    "key".) Mine are set to name = "apex_to_www", and key = "http.request.full_uri".
-#    (I've never been able to use a different key value.).
-#
-# 2. Instead, you can do those redirects in "Rules > Overview > Redirect rules"
-#    as a "custom filter expression:
-#
-#   - "When incoming requests match..."
-#     - Chose "Edit expression:"
-#       not starts_with(http.request.uri.path, "/.well-known/") and
-#          (
-#          not ssl or 
-#          http.host eq "mcacc-collars.charity"
-#          )
-#	  
-#   - "Then..."
-#     - "URL redirect"
-#       Type: Dynamic
-#       Expression: concat("https://www.mcacc-collars.charity", http.request.uri.path)
-#       Status: 301
-#       Preserve query string (checked. Query strings are used with .css & .js links)
-#
-# #1 & 2 each have their pros & cons:
-#
-# The 1st way (Bulk): applied after the blocking rules. This way seems more 
-# efficient to knock out malicious requests out (first, instead of redirecting
-# them, and then blocking them). Security > Analytics will have less noise
-# (explained next). 
-# 
-# The downside: normal traffic that needs to be redirected will go through the
-# whitelisting rules (below) twice. It's probably better to let the
-# inefficiency of the 2nd way (Rules) affect the malicious traffic than to let
-# inefficiency apply to the normal traffic. But, there's not that much normal
-# traffic compared to the flood of malicious traffic I get.
-#
-# The 2nd way (Rules) are applied early in Cloudflare's process.[1] The upside
-# is that normal traffic is redirected quickly (only goes through the whitelist
-# rules just once, after the redirect).
 
-# The downside: malicious traffic gets redirected and then blocked when it
-# returns. That seems inefficient. But, I guess I shouldn't care (let the
-# malicious people waste their time with redirects.).
-#
-# The real downside: Those redirects (malicious) appear in Security > Analytics,
-# making that page less useable to see real traffic. You can omit the display of
-# blocked requests (below). But, you can't omit those requests when they're
-# redirected (before they're blocked). The analytics screen gets junky.
-#
-# I think Rules (#2) is how it should be done. If I didn't look at the analytics
-# I would use Rules.
-#
-#
-# * REDIRECT other things
-#
-#   /images/[subdirectory] to /images/ 
-#
-# I created another bulk-redirect list for the /images/medium/ & /small/
-# subdirectories. They have smaller versions of the images in /images. I have
-# directory browsing for /images, but not for those subdirectories. I redirect
-# any request to browse those subdirs to /images/:
-#
-#
-# SOURCE URL                     								TARGET URL									STATUS
-# https://www.mcacc-collars.charity/images/medium				https://www.mcacc-collars.charity/images/ 	301
-# https://www.mcacc-collars.charity/images/medium/				"											301
-# https://www.mcacc-collars.charity/images/medium/index.html	"											301
-# https://www.mcacc-collars.charity/images/small				"											301
-# https://www.mcacc-collars.charity/images/small/				"											301
-# https://www.mcacc-collars.charity/images/small/index.html		"											301
-#
-# Do not enable any "parameters."
-#
-# I also bulk-redirect 3 other things:
-#
-#   "/license.txt" to "/LICENSE.txt"
-#   "/manifest.webmanifest" to "/site.webmanifest"
-#   "/security.txt" to "/.well-known/security.txt"
-#
-# Those are valid requests, but served by the other names. I fix that with those.
-#
-# * REDIRECT (short-lived docs/_redirects)
-#
-# I consider the above (bulk) redirects to be forever. When I have to redirect
-# a filename that's changed, I use the docs/_redirects file. I consider these
-# short-lived (even though they're 301 permanent). I.e., after a few months
-# there shouldn't be anymore requests; the redirect will be removed. (At that
-# time, I create a "workers routes" in Cloudflare's UI to return 410 (Gone)
-# because crawlers keep checking until they see it really gone. That's done with
-# workers/return-410.js. See that file for more info.).
-#
-#
-#===
 # * BLOCK MALICIOUS REQUESTS
 #
 # I was getting hundreds of requests for system files, things I don't have
@@ -155,19 +20,15 @@
 # trailing /).
 #
 # The first thing I do is expect anything (I'm going to whitelist below) to have
-# proper method, and no query string (unless it's .css or .js. I use a query-
-# string to bust the cache.):
+# proper method, and no query string:
 
 (
 http.request.method in {"GET" "HEAD" "OPTIONS"} and
-
-(http.request.uri.query eq "" or
-http.request.uri.path in {"/css/style.css" "/css/files.css" "/js/darkmode.js"}) 
-
+http.request.uri.query eq ""
 ) 
 
 # This creates a bunch of or's evaluated within the and-condition. There is a
-# close-parenthisis at the very end.
+# close-parenthisis at the very end (for the "and").
 
 and (
 
@@ -189,7 +50,7 @@ and (
 #
 # Next, I assume /css & /js are the next most-common requests:
 
-http.request.uri.path in {"/css/style.css" "/css/files.css" "/js/darkmode.js"} or
+http.request.uri.path in {"/css/style.v1a.css" "/css/files.v1a,css" "/js/darkmode.v1a.js"} or
 
 # Again, there could be directory browsing on those. That's whitelisted below
 # because it should be rare. (I don't have directory browsing enabled for those.
@@ -310,7 +171,7 @@ http.request.uri.path in {
 "/images/small"
 "/images/medium"}
 
-# The closing parenthesis. All the above "or" conditions are one "and" with
+# The closing parenthesis. All of the above "or" conditions are one "and" with
 # the method and query-string test.
 
 )
