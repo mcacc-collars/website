@@ -162,7 +162,7 @@
       <g class="TextShape">
        <g id="id4">
         <rect class="BoundingBox" stroke="none" fill="none" x="63" y="15548" width="2132" height="6365"></rect>
-        <text class="SVGTextShape" transform="rotate(90 710 15798)"><tspan class="TextParagraph"><tspan class="TextPosition" x="710" y="15798"><tspan font-family="Open Sans Condensed, sans-serif" font-size="1270px" font-weight="700" fill="rgb(221,221,221)" stroke="none">REFERENCE</tspan></tspan></tspan></text>
+        <text class="SVGTextShape" transform="rotate(90 710 15798)"><tspan class="TextParagraph"><tspan class="TextPosition" x="710" y="15798"><tspan font-family="Open Sans Condensed, sans-serif" font-size="1270px" font-weight="700" fill="rgb(221,221,221)" stroke="none" white-space="pre">REFERENCE</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="com.sun.star.drawing.CustomShape">
@@ -298,127 +298,127 @@
       <g class="TextShape">
        <g id="id25">
         <rect class="BoundingBox" stroke="none" fill="none" x="7408" y="642" width="4159" height="718"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="7658" y="1142"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">5 7/8”      </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="282px" font-weight="700" fill="rgb(0,0,0)" stroke="none">           </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">9”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="7658" y="1142"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">5 7/8”      </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="282px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">           </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">9”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id26">
         <rect class="BoundingBox" stroke="none" fill="none" x="381" y="372" width="4377" height="1908"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="1005"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none">3/8”</tspan></tspan><tspan class="TextPosition" x="631" y="1509"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    X-Small (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="2064"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    X-Small (long)</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="1005"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">3/8”</tspan></tspan><tspan class="TextPosition" x="631" y="1509"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    X-Small (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="2064"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    X-Small (long)</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id27">
         <rect class="BoundingBox" stroke="none" fill="none" x="381" y="5550" width="4790" height="2700"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="6183"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none">3/4”</tspan></tspan><tspan class="TextPosition" x="631" y="6687"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    Medium (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="7538"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    Medium (long)</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="6183"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">3/4”</tspan></tspan><tspan class="TextPosition" x="631" y="6687"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    Medium (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="7538"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    Medium (long)</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id28">
         <rect class="BoundingBox" stroke="none" fill="none" x="381" y="8542" width="4471" height="2409"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="9175"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none">1”</tspan></tspan><tspan class="TextPosition" x="631" y="9679"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    Large (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="10708"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    Large (long)</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="9175"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">1”</tspan></tspan><tspan class="TextPosition" x="631" y="9679"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    Large (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="10708"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    Large (long)</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id29">
         <rect class="BoundingBox" stroke="none" fill="none" x="381" y="11820" width="4287" height="2776"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="12453"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none">1-1/2”</tspan></tspan><tspan class="TextPosition" x="631" y="12763"><tspan font-family="Liberation Sans, sans-serif" font-size="212px" font-weight="400" fill="rgb(0,0,0)" stroke="none"> </tspan></tspan><tspan class="TextPosition" x="631" y="13195"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="400" fill="rgb(0,0,0)" stroke="none">    </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">X-Large (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="14380"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    X-Large (long)</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="12453"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">1-1/2”</tspan></tspan><tspan class="TextPosition" x="631" y="12763"><tspan font-family="Liberation Sans, sans-serif" font-size="212px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre"> </tspan></tspan><tspan class="TextPosition" x="631" y="13195"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">    </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">X-Large (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="14380"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    X-Large (long)</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id30">
         <rect class="BoundingBox" stroke="none" fill="none" x="9821" y="4742" width="6002" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10071" y="5236"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">10 1/8”                    </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="212px" font-weight="700" fill="rgb(0,0,0)" stroke="none"> </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">15 3/4”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10071" y="5236"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">10 1/8”                    </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="212px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre"> </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">15 3/4”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id31">
         <rect class="BoundingBox" stroke="none" fill="none" x="10599" y="5732" width="6152" height="726"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10849" y="6236"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">11 1/4”                     </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none"> </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">17 3/8”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10849" y="6236"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">11 1/4”                     </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre"> </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">17 3/8”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id32">
         <rect class="BoundingBox" stroke="none" fill="none" x="14939" y="10871" width="8956" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="15189" y="11364"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">17”                                                       </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none"> </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">28”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="15189" y="11364"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">17”                                                       </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre"> </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">28”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id33">
         <rect class="BoundingBox" stroke="none" fill="none" x="14445" y="11842" width="8719" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="14695" y="12335"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">17 3/8”                                              27 5/8”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="14695" y="12335"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">17 3/8”                                              27 5/8”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id34">
         <rect class="BoundingBox" stroke="none" fill="none" x="15652" y="14720" width="9718" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="15902" y="15213"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">19 1/4”                                                        </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none"> </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">31 1/2”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="15902" y="15213"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">19 1/4”                                                        </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre"> </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">31 1/2”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id35">
         <rect class="BoundingBox" stroke="none" fill="none" x="12545" y="8685" width="7694" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12795" y="9178"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">14 3/8”                                           23”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12795" y="9178"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">14 3/8”                                           23”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id36">
         <rect class="BoundingBox" stroke="none" fill="none" x="9211" y="2943" width="5294" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="9461" y="3437"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">8 3/4”          </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="282px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">13 1/8”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="9461" y="3437"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">8 3/4”          </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="282px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    </tspan><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">13 1/8”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id37">
         <rect class="BoundingBox" stroke="none" fill="none" x="8529" y="2014" width="5273" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8779" y="2508"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">7 5/8”              12 1/4”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8779" y="2508"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">7 5/8”              12 1/4”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id38">
         <rect class="BoundingBox" stroke="none" fill="none" x="11841" y="7644" width="9030" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12091" y="8138"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none">13 1/4”                                  21 3/8”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12091" y="8138"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">13 1/4”                                  21 3/8”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id39">
         <rect class="BoundingBox" stroke="none" fill="none" x="381" y="2825" width="4631" height="2323"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="3458"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none">5/8”</tspan></tspan><tspan class="TextPosition" x="631" y="3962"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    Small (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="4674"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none">    Small (long)</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="3458"><tspan font-family="Liberation Sans, sans-serif" font-size="564px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">5/8”</tspan></tspan><tspan class="TextPosition" x="631" y="3962"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    Small (short)</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="631" y="4674"><tspan font-family="Liberation Sans, sans-serif" font-size="423px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">    Small (long)</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id40">
         <rect class="BoundingBox" stroke="none" fill="none" x="8395" y="15757" width="2231" height="1040"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8749" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(161,70,126)" stroke="none">XX-Small</tspan></tspan><tspan class="TextPosition" x="9168" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(161,70,126)" stroke="none">6-8”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8749" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(161,70,126)" stroke="none" white-space="pre">XX-Small</tspan></tspan><tspan class="TextPosition" x="9168" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(161,70,126)" stroke="none" white-space="pre">6-8”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id41">
         <rect class="BoundingBox" stroke="none" fill="none" x="10500" y="15757" width="1846" height="1040"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10778" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(114,159,207)" stroke="none">X-Small</tspan></tspan><tspan class="TextPosition" x="10983" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(114,159,207)" stroke="none">8-12”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10778" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(114,159,207)" stroke="none" white-space="pre">X-Small</tspan></tspan><tspan class="TextPosition" x="10983" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(114,159,207)" stroke="none" white-space="pre">8-12”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id42">
         <rect class="BoundingBox" stroke="none" fill="none" x="12040" y="15757" width="1760" height="1040"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12451" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(119,188,101)" stroke="none">Small</tspan></tspan><tspan class="TextPosition" x="12383" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(119,188,101)" stroke="none">10-14”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12451" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(119,188,101)" stroke="none" white-space="pre">Small</tspan></tspan><tspan class="TextPosition" x="12383" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(119,188,101)" stroke="none" white-space="pre">10-14”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id43">
         <rect class="BoundingBox" stroke="none" fill="none" x="14935" y="15757" width="1970" height="1040"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="15256" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(230,233,5)" stroke="none">Medium</tspan></tspan><tspan class="TextPosition" x="15383" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(230,233,5)" stroke="none">14-20”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="15256" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(230,233,5)" stroke="none" white-space="pre">Medium</tspan></tspan><tspan class="TextPosition" x="15383" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(230,233,5)" stroke="none" white-space="pre">14-20”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id44">
         <rect class="BoundingBox" stroke="none" fill="none" x="17451" y="15757" width="1970" height="1040"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="17957" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(255,134,13)" stroke="none">Large</tspan></tspan><tspan class="TextPosition" x="17899" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(255,134,13)" stroke="none">16-26”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="17957" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(255,134,13)" stroke="none" white-space="pre">Large</tspan></tspan><tspan class="TextPosition" x="17899" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(255,134,13)" stroke="none" white-space="pre">16-26”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id45">
         <rect class="BoundingBox" stroke="none" fill="none" x="21438" y="15757" width="1970" height="1040"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="21769" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(255,56,56)" stroke="none">X-Large</tspan></tspan><tspan class="TextPosition" x="21886" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(255,56,56)" stroke="none">24-30”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="21769" y="16200"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(255,56,56)" stroke="none" white-space="pre">X-Large</tspan></tspan><tspan class="TextPosition" x="21886" y="16594"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(255,56,56)" stroke="none" white-space="pre">24-30”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="com.sun.star.drawing.LineShape">
@@ -466,79 +466,79 @@
       <g class="TextShape">
        <g id="id53">
         <rect class="BoundingBox" stroke="none" fill="none" x="25140" y="9244" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25689" y="9737"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">4.6 - 7.3”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25689" y="9737"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">4.6 - 7.3”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id54">
         <rect class="BoundingBox" stroke="none" fill="none" x="25146" y="10268" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25695" y="10761"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">5.4 - 8.9”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25695" y="10761"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">5.4 - 8.9”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id55">
         <rect class="BoundingBox" stroke="none" fill="none" x="25140" y="6236" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25689" y="6729"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">3.6 - 5.5”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25689" y="6729"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">3.6 - 5.5”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id56">
         <rect class="BoundingBox" stroke="none" fill="none" x="25150" y="7111" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25699" y="7604"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">4.2 - 6.8”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25699" y="7604"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">4.2 - 6.8”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id57">
         <rect class="BoundingBox" stroke="none" fill="none" x="25140" y="3390" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25689" y="3883"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">2.8 - 4.2”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25689" y="3883"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">2.8 - 4.2”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id58">
         <rect class="BoundingBox" stroke="none" fill="none" x="25141" y="4268" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25690" y="4761"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">3.2 - 5.0”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25690" y="4761"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">3.2 - 5.0”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id59">
         <rect class="BoundingBox" stroke="none" fill="none" x="25140" y="996" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25689" y="1489"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">1.9 - 2.9”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25689" y="1489"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">1.9 - 2.9”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id60">
         <rect class="BoundingBox" stroke="none" fill="none" x="25141" y="1612" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25690" y="2105"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">2.4 - 3.9”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25690" y="2105"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">2.4 - 3.9”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id61">
         <rect class="BoundingBox" stroke="none" fill="none" x="2620" y="15780" width="5706" height="1999"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3215" y="16223"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(0,0,0)" stroke="none">Commonly-recognized sizes:</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="6514" y="17096"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(0,0,0)" stroke="none">overlaps:</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3215" y="16223"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">Commonly-recognized sizes:</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="6514" y="17096"><tspan font-family="Liberation Sans, sans-serif" font-size="353px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">overlaps:</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id62">
         <rect class="BoundingBox" stroke="none" fill="none" x="25115" y="91" width="2724" height="807"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="26295" y="665"><tspan font-family="Liberation Sans, sans-serif" font-size="494px" font-weight="700" fill="rgb(0,0,0)" stroke="none">⌀</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="26295" y="665"><tspan font-family="Liberation Sans, sans-serif" font-size="494px" font-weight="700" fill="rgb(0,0,0)" stroke="none" white-space="pre">⌀</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id63">
         <rect class="BoundingBox" stroke="none" fill="none" x="25142" y="12570" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25691" y="13063"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">5.5 - 8.8”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25691" y="13063"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">5.5 - 8.8”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id64">
         <rect class="BoundingBox" stroke="none" fill="none" x="25098" y="13964" width="2724" height="705"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25703" y="14457"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none">6.1 - 10”</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="25703" y="14457"><tspan font-family="Liberation Sans, sans-serif" font-size="406px" font-weight="400" fill="rgb(0,0,0)" stroke="none" white-space="pre">6.1 - 10”</tspan></tspan></tspan></text>
        </g>
       </g>
       <g class="TextShape">
        <g id="id65">
         <rect class="BoundingBox" stroke="none" fill="none" x="2955" y="20040" width="11315" height="646"></rect>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3205" y="20478"><tspan font-family="Roboto Mono Light" font-size="300px" font-weight="700" fill="rgb(160,160,160)" stroke="none">www.mcacc-collars.charity</tspan></tspan></tspan></text>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3205" y="20478"><tspan font-family="Roboto Mono Light" font-size="300px" font-weight="700" fill="rgb(160,160,160)" stroke="none" white-space="pre">www.mcacc-collars.charity</tspan></tspan></tspan></text>
        </g>
       </g>
      </g>
