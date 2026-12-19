@@ -446,15 +446,15 @@
           <g>
            <defs>
             <linearGradient id="gradient1" x1="19230" y1="2353" x2="21755" y2="2353" gradientUnits="userSpaceOnUse">
-             <stop offset="0" style="stop-color:rgb(255,255,255)"></stop>
-             <stop offset="1" style="stop-color:rgb(0,0,0)"></stop>
+             <stop offset="0" stop-color="rgb(255,255,255)"></stop>
+             <stop offset="1" stop-color="rgb(0,0,0)"></stop>
             </linearGradient>
            </defs>
-           <path style="fill:url(#gradient1)" d="M 19230,1866 L 21754,1866 21754,2841 19230,2841 19230,1866 Z "></path>
+           <path fill="url(#gradient1)" d="M 19230,1866 L 21754,1866 21754,2841 19230,2841 19230,1866 Z "></path>
           </g>
          </mask>
         </defs>
-        <g style="mask:url(#mask1)">
+        <g mask="url(#mask1)">
          <path fill="rgb(255,255,255)" stroke="none" d="M 20492,2841 L 19230,2841 19230,1866 21754,1866 21754,2841 20492,2841 Z "></path>
         </g>
        </g>
@@ -489,15 +489,15 @@
           <g>
            <defs>
             <linearGradient id="gradient2" x1="2029" y1="10469" x2="2029" y2="12677" gradientUnits="userSpaceOnUse">
-             <stop offset="0" style="stop-color:rgb(255,255,255)"></stop>
-             <stop offset="1" style="stop-color:rgb(0,0,0)"></stop>
+             <stop offset="0" stop-color="rgb(255,255,255)"></stop>
+             <stop offset="1" stop-color="rgb(0,0,0)"></stop>
             </linearGradient>
            </defs>
-           <path style="fill:url(#gradient2)" d="M 1572,10469 L 2486,10469 2486,12677 1572,12677 1572,10469 Z "></path>
+           <path fill="url(#gradient2)" d="M 1572,10469 L 2486,10469 2486,12677 1572,12677 1572,10469 Z "></path>
           </g>
          </mask>
         </defs>
-        <g style="mask:url(#mask2)">
+        <g mask="url(#mask2)">
          <path fill="rgb(255,255,255)" stroke="none" d="M 2029,12677 L 1572,12677 1572,10469 2486,10469 2486,12677 2029,12677 Z "></path>
         </g>
        </g>
