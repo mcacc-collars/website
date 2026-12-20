@@ -72,11 +72,8 @@
 /icon.svg
 	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
 	Content-Type: image/svg+xml; charset=utf-8
-	Content-Security-Policy: default-src 'none'; script-src 'none'; style-src 'none'
+	Content-Security-Policy: sandbox; default-src 'none'; script-src 'none'; style-src 'none'
 	
-	# the prior .svg was just a .png wrapped in svg tags. It required style-src unsafe-inline.
-	# Content-Security-Policy: default-src 'none'; script-src 'none'; style-src 'unsafe-inline'
-
 
 # LICENSE.txt never changes
 #	1 mo + 1 wk additional
@@ -103,7 +100,7 @@
 	Cache-Control: public, max-age=86400
 	Content-Type: application/gzip
 
-# site.webmanifest is much like faviicons
+# site.webmanifest is much like favicons
 #	2 wks, 4 days additional
 /site.webmanifest
 	Cache-Control: public, max-age=1209600, stale-while-revalidate=345600
@@ -173,14 +170,21 @@
 /images*.svg
 	Content-Type: image/svg+xml; charset=utf-8
 	Content-Disposition: inline
-
 	Content-Security-Policy: sandbox; default-src 'none'; img-src 'self'; style-src 'none'; frame-ancestors 'none'
 
-
-	# I need to figure out why I have to use unsafe-inline for style
-	#Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; frame-ancestors 'none'; sandbox
-	
-
+	# Important: I serve 3 image/*svg files created with LibreOffice Draw. They contain inline style. You either
+	# have to use "style-src 'unsafe-inline'", or edit the svg files to change:
+	#
+	# style="white-space: pre"				to white-space="pre"
+	# style="mask:url(#mask1)"				to mask="url(#mask1)"				(there is a mask2 also)
+	# style="fill:url(#gradient1)"			to fill="url(#gradient1)"			(there is a gradient2 also)
+	# style="stop-color:rgb(255,255,255)	to stop-color="rgb(255,255,255)"	(there is a 0,0,0 also)
+	#
+	# I also use SVG Sanitizer (svg.enshrined.co.uk) which claims to improve some things,
+	# and then SVG Validator (svggenie.com/tools/svg-validator) to make sure everything turned out ok.
+	# 
+	# After doing that (and deploying to the site), be sure to use F12 > Console to see if there are
+	# any problems requesting the .svg.
 
 #------------------------
 # Cache files 1 week (I could probably do 4).
