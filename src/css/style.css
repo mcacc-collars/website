@@ -115,7 +115,7 @@ body {margin: 0;
 	font-family: Verdana, sans-serif;}
 
 /* This comes from w3.css. I added h7. If used, specify as <div class="h7" "role="heading" aria-level="7"> */
-h1,h2,h3,h4,h5,h6,div.h7{font-family:"Segoe UI",Arial,sans-serif;font-weight:600;margin:10px 0}
+h1,h2,h3,h4,h5,h6,div.h7{font-family:"Segoe UI",Arial,sans-serif;font-weight:600;margin:10px 0;}
 
 main, footer {margin: 0 2%;}
 
@@ -126,7 +126,13 @@ h1, h2, h3, h4, h5, h6, div.h7 {opacity: var(--heading-opacity);}
 /* Heading sizes comes from w3.css. It uses a base font-size: 15px. I don't set a base font-size. So, I made
  * the heading sizes proportional. */
 /* h1{font-size:36px}h2{font-size:30px}h3{font-size:24px}h4{font-size:20px}h5{font-size:18px}h6{font-size:16px} */
-h1{font-size:2.4rem}h2{font-size:2.0rem}h3{font-size:1.6rem}h4{font-size:1.33rem}h5{font-size:1.2rem}h6{font-size:1.1rem}div.h7{font-size:0.92rem}
+h1{font-size:2.4rem;}
+h2{font-size:2.0rem;}
+h3{font-size:1.6rem;}
+h4{font-size:1.33rem;}
+h5{font-size:1.2rem;}
+h6{font-size:1.1rem;}
+div.h7{font-size:0.92rem;}
 
 
 /* TABLE OF CONTENTS
@@ -138,7 +144,7 @@ main nav {display: inline-block;
 	border-bottom: 1px solid var(--subtle-line-color);
 	/* Using the same left-indent as used elsewhere 
 	 * Add some left/right padding (inner space) to the nav box */
-	margin: .2em 0 .2em calc(clamp(1rem, 2.1vw, 1.75rem));
+	margin: .2em 0 .2em clamp(1rem, 2.1vw, 1.75rem);
 	padding: 0 2% 0 2%; /* make the top/bottom border extend further */}
 
 /* Add some top/bottom distance to the outer (parent) ol */
@@ -167,25 +173,22 @@ main nav span {text-transform: uppercase;
 /* Set the distance from ol marker (number) to text */
 main nav ol li {padding-left: .025rem;}
 
-/* Set the chold ul markers to dash, and their distance to text. */
+/* Set the child ul markers to dash, and their distance to text. */
 main nav ul li {list-style-type: "-";
 	padding-left: .7rem;} /* distance between dash and text */
 
-
-
-/* undo the large touch area for other links */
+/* undo the large touch area given to other links */
 main nav ol a {display: inline-block;
 	position: relative;
 	padding: 0.0rem;
 	margin: -0.0rem;
 	text-decoration: none;                /* Removes the default solid line */
-
   /* border: 1px solid #ff3333; */ }
 
 
 
 /* LINKS
- * Increase the touchable area of links */
+ * Increase the touchable area of links for accessiblity */
 a {display: inline-block;
 	position: relative;
 	padding: 0.5rem;
@@ -195,23 +198,51 @@ a {display: inline-block;
 text-decoration-line: underline;
 text-decoration-thickness: .05em;
 
-/* I like a little space between text & underline */
+/* I like a little space between text & underline
+ * - I reduce this distance for headings that are links, and increase it for
+ *   footnote links */
 text-underline-offset: .21em;}
 
-/* The space I like for links in ordinary text is too much for headers. So far,
- * I only have links within h2 headers. */
+/* The space I like for links in ordinary text is too much for headers.
+ * - So far, I only have links within h2 headers. I style all headers in case
+ *   that changes. */
 h2 a, h3 a, h4 a, h5 a, h6 a {text-underline-offset: .19em;}
-
-/* Turn off link styling for inline notes */
-sup.fn.inline a {
-all: unset;
-}
 
 
 a:link {color: var(--a-link);}
 a:visited {color: var(--a-visited);}
 a:hover {color: var(--a-hover);}
 a:active {color: var(--a-active);}
+
+/******* External links *******
+ * Insert NE arrow to external links - but not archive links */
+a:not(sup *)[rel~="external"]::after {
+content: " ↗";
+display: inline-block;
+margin-left: 0.18em;
+font-size: 0.83em;
+text-decoration: none;
+vertical-align: super;
+line-height: .8em;}
+
+/******* "(archived)" links *******
+ * Remember: the "archived" reference link can also occur within footnotes too */
+sup.arch {
+font-size: .76em;
+font-style: italic;
+line-height: .8em; 
+white-space: nowrap;} /* or use word-joiner? \u2060 or &#8288; */
+
+sup.arch a {
+text-decoration-line: none;
+/* text-decoration-style: dotted; 
+text-underline-offset: .22em;
+text-decoration-thickness: .01em; */ 
+
+/* increase the letter spacing just a little for readability
+sup.archived a {letter-spacing: 0.025em;} */ }
+
+/* END LINKS */
 
 
 /* ol & ul *
@@ -224,34 +255,6 @@ ol p, ul p {margin-top: .55em; margin-bottom: .55em;}
 .center {text-align: center;}
 .smaller {font-size: 90%;}
 span.nowrap {white-space: nowrap;}
-
-
-/* Remember: the "archived" reference link can also occur within footnotes */
-sup.arch {
-font-size: .76em;
-font-style: italic;
-line-height: .8em; 
-white-space: nowrap; } /* or use word-joiner? \u2060 or &#8288; */
-
-sup.arch a {
-text-decoration-line: none;
-/* text-decoration-style: dotted; 
-text-underline-offset: .22em;
-text-decoration-thickness: .01em; */ }
-
-/* Insert NE arrow to external links - but not archive links */
-a:not(sup *)[rel~="external"]::after {
-content: " ↗";
-display: inline-block;
-margin-left: 0.18em;
-font-size: 0.83em;
-text-decoration: none;
-vertical-align: super;
-line-height: .8em;}
-
-
-/* increase the letter spacing just a little for readability
-sup.archived a {letter-spacing: 0.025em;} */
 
 
 /***********************************************
@@ -324,23 +327,55 @@ div.images a {padding: 0;
 
 
 /* FOOTNOTES "sup" appearance
+
+/* Give a little space between the footnote marker and the text it's against
+ * (the reference marker in the main text, not the marker in the footnotes
+ * S secion) */
+main sup.fn {padding-left: 0.125em;
+font-size: 0.78em;
+white-space: nowrap;}
+
+
+/* The footnote symbol is within a span tag. This is the only way to put some
+ * space between it and the brackets. (Letter-spacing adds some trailing space
+ * which doesn't look right. I insert a space, and size it small.) */
+footer section#notes aside p sup a span::before,
+main sup.fn a span::before {content:" "; font-size: .2em;}
+footer section#notes aside p sup a span::after,
+main sup.fn a span::after {content:" "; font-size: .2em;}
+
+/* Make the underline dotted, and a little lower than the brackets */
+main sup.fn a,
+footer section#notes aside p sup a {text-decoration-style: dotted; 
+text-underline-offset: 0.38em;
+text-decoration-thickness: .01em;}
+
+/* Exceptions:
  * - section#notes is in the footer. 
  * - aside.inline-notes is in main (only the collars_leashes & lk1900 pages) */
-footer section#notes > aside > p:first-of-type sup:first-of-type, main aside.inline-notes sup {font-size: 0.88rem;
+footer section#notes > aside > p:first-of-type sup:first-of-type, 
+main aside.inline-notes sup {
+	font-size: .89em;
 	vertical-align: text-top;
 	position: relative;
 	top: -0.18rem;
 	right: -0.01rem;
 	margin-right: .8em; /* Put some space between the superscript and the note */ }
 
-/* Outline footnote reference when the link to it is clicked (from the footnote) */
+/* Turn off link styling for inline notes.
+ * - These are not really clicKblw links. They're wrapped in <a> to use aria
+ *   role & label. */
+sup.fn.inline a {
+all: unset;} 
+
+/* When clicked, outline footnote reference (when the link to it is clicked from the footnote itself) */
 main sup.fn a:target {font-weight: bold;
 border: 1px solid var(--bold-color);
 margin-left: .065em;
 margin-right: .065em;
-padding: .15em .33em .38em .33em;} 
+padding: .15em .33em .38em .33em;}
 
-/* Sidebar footnote when link to it is clicked (from the reference) */
+/* When clicked, sidebar the footnote (when the link to it is clicked from the footnote reference in the text) */
 section#notes aside:target {border-left: 1px solid var(--bold-color);
 margin-left: -1%;
 padding-left: .9%;} 
@@ -644,6 +679,9 @@ body#resources footer aside u {text-decoration-line: underline;
 /* text-decoration-style: dashed; */
 text-decoration-thickness: .5px;
 text-underline-offset: .2em;}
+
+/* The endnotes shouldn't look like links. */
+body#resources footer section#notes aside p sup a {all: unset;}
 
 /* } */ /* END RESOURCES */
 
