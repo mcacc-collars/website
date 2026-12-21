@@ -36,7 +36,7 @@ normal=$(tput sgr0)
 
 # If a parm was passed, set choice to that. Otherwise, prompt for it.
 if [ -n "$1" ]; then
-	choice=$1 
+	choice=$1
 else
 	echo -e " html:\t$(tput smul)h$(tput sgr0)ome"
 	echo -e "\t$(tput smul)4$(tput sgr0)04"
@@ -153,11 +153,22 @@ if [ ${page:0:4} = 'html' ]; then
 	# value changes, it must be changed there too.
 	sha256='sha256-rEaXJQujwFig9Fiflr+rVPy+GReId/T8HZe8r6+AzqE='
 
+# CSS & JS files
+# These files have versioned filenmames. Test if it exists, and remind that
+# they must be unversioned for this script.
 else
 
 	cmd1="echo '/* Human-readble source available at https://github.com/mcacc-collars/website/ in src/${path} */' > docs/${path}.TMP"
 
 	cmd2="minify src/$path >> docs/${path}.TMP"
+
+	
+	# Make sure the unversioned file exists.
+	if [[ ! -f "src/$path" ]]; then
+		echo "ERROR: src/$path ${bold}does not exist.${normal}"
+		echo "       Did you forget to rename (or symlink) the versioned filename to ${bold}src/$path${normal}?"
+		exit
+	fi
 
 fi
 
