@@ -21,7 +21,7 @@ Important: the inline `<script>` is made csp safe (Content Security Policy) with
 
 If the hash changes, darkmode will stop working. See your browser's "console" for the error. **Always** use `min.sh` to create the .html files in `docs/`. The hash value in `min.sh` and `docs/_headers` **must be the same.** 
 
-FWIW: If there were inline style (`<style>` or `style=`), that would need a hash too. Instead, page-specific style is moved to `/css/styles.css` (scoped to the specific page using body#id). The only reason inline `<script>` exists is because darkmode can flash on page load without that processing done there (in the HTML when it loads).
+FWIW: If there were inline style (`<style>` or `style=`), that would need a hash too. Instead, page-specific style is moved to `css/styles.css` (scoped to the specific page using body#id). The only reason inline `<script>` exists is because darkmode can flash on page load without that processing done there (in the HTML when it loads).
 
 --
 [1] By convention, GitHub Pages uses `docs/` as the home directory. Cloudflare Workers uses `dist/` by convention. I would like to use that (it's more semantic about the directory's purpose). But, then a custom workflow has to be used on Github Pages. It seems easier to tell Cloudflare Workers to use `docs/` in `/wrangler.jsonc`.
