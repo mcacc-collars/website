@@ -207,6 +207,7 @@ a {display: inline-block;
 	margin: -0.5rem;
 /* border: 1px solid #ff3333; */
 
+
 text-decoration-line: underline;
 text-decoration-thickness: .05em;
 
@@ -682,18 +683,15 @@ border: 2px solid red;} */
 /* RESOURCES */
 /* @scope (body#resources) { */
 
-body#resources ul.res > li::marker {content: "➤"; font-size: .96rem;}
+body#resources ul.res > li::marker {content: "➤"; font-size: .95rem;}
 body#resources ul.supp li::marker {content: "-"; font-size: .95rem;}
 body#resources ul.res li {padding-left: .7rem;}
 body#resources ul.res > li:not(:first-child) {margin-top: .5rem;}
 /* ➤ ★ ☀︎ ✷ ✴︎ ▸ */
-body#resources footer aside u {text-decoration-line: underline;
-/* text-decoration-style: dashed; */
-text-decoration-thickness: .5px;
-text-underline-offset: .2em;}
 
 /* The endnotes shouldn't look like links. */
 body#resources footer section#notes aside p sup a {all: unset;}
+
 
 /* } */ /* END RESOURCES */
 
