@@ -16,10 +16,6 @@
 	X-Content-Type-Options: nosniff
 	Strict-Transport-Security: max-age=7776000; includeSubDomains
 
-# 
-# I don't have to fallback anymore: script-src 'unsafe-inline'
-#		Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline';  img-src 'self';  object-src 'none'; frame-ancestors 'none'; base-uri 'self'
-
 #------------------------
 # /.well-known gets no hsts. (It gets no http nor apex bulk-redirect either. 
 # Per RFC 8615, requests to this directory shouldn't be changed. I block .php &
@@ -111,24 +107,23 @@
 # All the html is cached fairly short. The home page doesn't change as often
 # as the other pages. 
 
-# Home (html) 2 day + 2 day (I was doing 4 days + 0)
+# Home (html) 4 day + 2 day
 # - I could go longer after the site's done.
 #
 /
-	Cache-Control: public, max-age=172800, stale-while-revalidate=172800
+	Cache-Control: public, max-age=345600, stale-while-revalidate=172800
 	Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=()
 	X-Frame-Options: DENY
 
 	# Note!!! if darkmode stops working, check the script-src hash !!!! >>>>
-
+	#
 	Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-rEaXJQujwFig9Fiflr+rVPy+GReId/T8HZe8r6+AzqE='; style-src 'self';  img-src 'self';  object-src 'none'; frame-ancestors 'none'; base-uri 'self'
 	#                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-#
-# Resources (html) for 12 hrs + 12 hrs (I was doing 2 days + 0)
-# - I should do 1 day + 1 day, then 2 + 1 as the html isn't changed as much over time.
+# Resources (html) for 1 day + 12 hrs
+# - I should increase to 2 + 1 days, and longer as the html isn't changed as much over time.
 /resources/*
-	Cache-Control: public, max-age=43200, stale-while-revalidate=43200
+	Cache-Control: public, max-age=86400, stale-while-revalidate=43200
 	Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=()
 	X-Frame-Options: DENY
 	Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-rEaXJQujwFig9Fiflr+rVPy+GReId/T8HZe8r6+AzqE='; style-src 'self';  img-src 'self';  object-src 'none'; frame-ancestors 'none'; base-uri 'self'
@@ -152,13 +147,14 @@
 
 
 #------------------------
-# Cache /image files 5 days + 2 days (was doing 1 week + 0)
+# Cache /image files 1 wk + 3 days
+# (I should do immutable, add "v2" to the filename if an image changes)
 /images/*
-	Cache-Control: public, max-age=432000, stale-while-revalidate=172800
+	Cache-Control: public, max-age=604800, stale-while-revalidate=259200
 	Cross-Origin-Resource-Policy: same-site
 
 /images-ref/*
-	Cache-Control: public, max-age=432000, stale-while-revalidate=172800
+	Cache-Control: public, max-age=604800, stale-while-revalidate=259200
 	Cross-Origin-Resource-Policy: same-site
 
 /images*.jpg
