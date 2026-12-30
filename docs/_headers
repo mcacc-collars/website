@@ -214,11 +214,14 @@
 # Canonicals for downloadable files
 # - zips fon't get this.
 # - I serve some pdfs made by Juki. If they're indexed, google complains there's
-#   no cannonical. I don't want to say my copies are cannonical, nor do I want to
-#   keep up with changes to Juki's served location. So, I say noindex.
+#   no cannonical. I don't want to say cannonical (they're copies I serve), nor
+#   do I want to keep up with changes to Juki's served location. So, I say noindex.
 
 /files/du1181n.pdf
 	X-Robots-Tag: noindex
+
+/files/hot-knife-table-dimensions.pdf
+	Link: <https://www.mcacc-collars.charity/files/hot-knife-table-dimensions.pdf>; rel="canonical"
 
 # This is a Juki manual I heavily modified to make english-only, more readible. I 
 # think it's fair to index and make mine canonical.
