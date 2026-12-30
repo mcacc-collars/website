@@ -3,9 +3,10 @@ user-agent: SemrushBot
 crawl-delay: 20
 disallow:
 
-#user-agent: SiteAuditBot
-#crawl-delay: 2
-#disallow:
+# -- doesn't respect crawl delay
+user-agent: SiteAuditBot
+crawl-delay: 4
+disallow: /
 
 # Ahrefs
 user-agent: AhrefsBot
